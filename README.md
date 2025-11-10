@@ -1,2 +1,0 @@
-# VerMed
-Medication verification app
